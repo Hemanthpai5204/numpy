@@ -1,10 +1,9 @@
-- [x] Create app.py with Flask setup and imports
-- [x] Load rf_model.pkl and scaler.pkl
-- [x] Define preprocessing function to handle input data
-- [x] Define /predict POST endpoint for prediction
-- [x] Test the app by running it
-- [x] Create templates/index.html with HTML form for inputting features
-- [x] Add basic CSS styling to the form
-- [x] Add JavaScript to submit form data to /predict endpoint and display result
-- [x] Update app.py to serve the HTML page at root route
-- [x] Test the full app with frontend
+# Deployment to Netlify TODO
+
+- [x] Create requirements.txt with dependencies (Flask, pandas, numpy, scikit-learn) in netlify/functions/
+- [x] Create public/index.html by copying templates/index.html and updating fetch URL to /.netlify/functions/predict
+- [x] Create netlify/functions/predict.py as serverless function replicating predict logic
+- [x] Create netlify.toml for Netlify configuration
+- [x] Install Netlify CLI if not present
+- [x] Run netlify deploy to deploy the project
+- [ ] Test the deployed site
